@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208269480197",
+    "project_id": "leishmaniosestats",
+    "storage_bucket": "leishmaniosestats.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208269480197:android:44ae63e411967f8367676c",
+        "android_client_info": {
+          "package_name": "com.example.leishmaniose_stats"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoIl4T81oJ2CEKY1qIxo-rQfZvo6YfDQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

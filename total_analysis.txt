@@ -1,0 +1,10 @@
+﻿Analyzing leishmaniose_stats...                                 
+
+warning - Unused import: 'dart:io' - lib\fiche_suivi_patient.dart:1:8 - unused_import
+warning - The operand can't be 'null', so the condition is always 'true' - lib\fiche_suivi_patient.dart:99:49 - unnecessary_null_comparison
+warning - The '!' will have no effect because the receiver can't be null - lib\fiche_suivi_patient.dart:100:48 - unnecessary_non_null_assertion
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\home.dart:179:56 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\home.dart:190:56 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\login.dart:62:11 - use_build_context_synchronously
+warning - Unused import: 'package:leishmaniose_stats/home.dart' - lib\main.dart:5:8 - unused_import
+
